@@ -1,0 +1,108 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+    /* 👇 TU FOTO COMO FONDO */
+    background-image: url(fondo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* CONTENEDOR DEL FORMULARIO */
+.contenedor{
+    width: 450px;
+    margin: 40px auto;
+
+    /* fondo blanco transparente para que se vea el fondo */
+    background: rgba(255, 255, 255, 0.92);
+
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* TITULO */
+h2{
+    text-align: center;
+    color: #333;
+}
+
+/* TEXTO */
+p{
+    text-align: center;
+    color: #666;
+}
+
+/* LABELS */
+label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* INPUTS */
+input, select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* EFECTO AL SELECCIONAR */
+input:focus, select:focus{
+    border: 2px solid #28a745;
+    outline: none;
+}
+
+/* BOTÓN */
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #218838;
+}
+
+#mensaje{
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+    background-image: url("fondo.jpg"); /* O el nombre largo que tengas */
+    background-size: cover;
+    
+    /* CAMBIA ESTA LÍNEA para mover la imagen a la derecha */
+    background-position: right center; 
+    
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.contenedor {
+    width: 450px;
+    /* Cambia la línea de abajo: 40px arriba/abajo, y 80px a la izquierda */
+    margin: 40px 0px 40px 80px; 
+    
+    /* El resto de tus propiedades se quedan igual */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    background: rgba(255, 255, 255, 0.92);
+}
